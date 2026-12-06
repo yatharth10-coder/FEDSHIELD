@@ -1,0 +1,15 @@
+{
+  "train_records": 175341,
+  "test_records": 82332,
+  "features": 42,
+  "encoded_features": 194,
+  "rounds": 12,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "clients": 5,
+  "elapsed_seconds": 189.82,
+  "sampled": false
+}
